@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Portfolio </title>
+    <script src="https://kit.fontawesome.com/dbee5e7b61.js" crossorigin="anonymous"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+</head>
+<body>
+    <!-- Navigation bar -->
+    <header class="site-header">
+        <div class="continer nav-wrapper">
+            <a href="#home" class="brand-logo">PORTFOLIO</a>
+            <!-- Nav-links -->
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#project">Projects</a>
+                <a href="#services">Services</a>
+            </nav>
+            <a href="#contact" class="btn-talk-nav">Let's Talk</a>
+            <button  type="button" class="nav-toggle" aria-label="Toggle navigation">
+               <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero content">
+                <P class="hero-greeting"> Welcome to My Portfolio </P>
+                <h1 class="hero-headline"> I'am <span>MONGKOL</span></h1>
+                <h2 class="hero-role"> Web Developer</h2>
+                <p class="hero-bio">I turn ideas into thoughtful digital products - with clean code,<br> polished
+                    interfaces, and experiences people enjoy using.</p>
+                <div class="hero-action">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+            <!-- hero visual -->
+            <div class="hero-visual">
+                <img src="img.jpg" alt="web dev">
+            </div>
+        </div>
+    </section>
+    <!-- About me section -->
+    <section id="about" class="about-section">
+        <div class="container about-grid">
+            <div class="about-img-wrapper">
+                <img src="code.jpg" alt="About Me">
+            </div>
+            <div class="about-content">
+                <h2 class="title">About Me</h2>
+                <p class="about-desc-1">I am a passionate web developer with experience in creating responsive and
+                    user-friendly websites. I specialize in front-end development and have a strong foundation in
+                    back-end technologies.
+                </p>
+                <P class="about-desc-2">From the first sketch to the final product, I strive to create digital
+                    experiences that are both functional and aesthetically pleasing.
+                </p>
+                <div class="about-highlight">
+                    <div class="hightlight-items">
+                        <span class="blllet-dot">.</span>
+                        <span> Thooughtful Design</span>
+                    </div>
+                    <div class="hightlight-items">
+                        <span class="blllet-dot">.</span>
+                        <span> Maintainable Code</span>
+                    </div>
+                    <div class="hightlight-items">
+                        <span class="blllet-dot">.</span>
+                        <span> Constant Learning</span>
+                    </div>
+                    <div class="hightlight-items">
+                        <span class="blllet-dot">.</span>
+                        <span> Real-World Impact</span>
+                    </div>
+                </div>
+                <div class="about-divider"></div>
+                <a href="#service" class="about-link">Learn More!</a>
+            </div>
+
+        </div>
+    </section>
+    <!-- skills and Technalogies section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <p class="section-subtitle">The tools I use to shape ideas into fast, responsive, and relible digital
+                experiences.</p>
+            <!-- skills-grid -->
+            <div class="skill-grid">
+                <!-- fronend -->
+                <div class="skill-card light">
+                    <div class="skill-icon-wrap">
+                        <i class="fa-brands fa-web-awesome"></i>
+                    </div>
+                    <h3 class="card-title">FRONTEND</h3>
+                    <P>HTML, CSS, JavaScript, Nest JS, Next Js, Tailwind CSS</P>
+                </div>
+                <!-- backend -->
+                <div class="skill-card dark">
+                    <div class="skill-icon-wrap">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="card-title">BACKEND</h3>
+                    <P>Node, Express, Typescript, MongoDB, MySQL, PostgreSQL</P>
+                </div>
+                <!-- Tools -->
+                <div class="skill-card light">
+                    <div class="skill-icon-wrap">
+                        <i class="fa-solid fa-fill"></i>
+                    </div>
+                    <h3 class="card-title">TOOLS</h3>
+                    <P>Git, GitHub, Postman, ...</P>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Project Porfolio  Section -->
+    <section class="project-section" id="project">
+        <div class="container">
+            <h2 class="section-title">Project Porfolio</h2>
+            <p class="section-subtiltle">
+                A curated list of design prototypes, operational systems, and side-projects.
+            </p>
+            <!-- project -->
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="pro1.jpg" alt="pro">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <h3 class="project-name">TaskFlow</h3>
+                            <p class="project-sammary">A Clean task manager for organizing everyday work.
+                            </p>
+                            <span class="project-tech">HTML, CSS, JS</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- project 2 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="pro2.jpg" alt="pro">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <h3 class="project-name">TaskFlow</h3>
+                            <p class="project-sammary">A Clean task manager for organizing everyday work.
+                            </p>
+                            <span class="project-tech">HTML, CSS, JS</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- project 3 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="pro3.jpg" alt="pro">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <h3 class="project-name">TaskFlow</h3>
+                            <p class="project-sammary">A Clean task manager for organizing everyday work.
+                            </p>
+                            <span class="project-tech">HTML, CSS, JS</span>
+                        </div>
+                    </div>
+                </article>
+                <!-- project 4 -->
+                <article class="project-card">
+                    <div class="project-thumbnail">
+                        <img src="pro4.jpg" alt="pro">
+                    </div>
+                    <div class="project-info">
+                        <div class="project-meta">
+                            <h3 class="project-name">TaskFlow</h3>
+                            <p class="project-sammary">A Clean task manager for organizing everyday work.
+                            </p>
+                            <span class="project-tech">HTML, CSS, JS</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- Services / How I can help? Section ? -->
+    <section class="services-section" id="services">
+        <div class="container services-grid">
+            <div class="services-left">
+                <div class="services-icon-wrap">
+                    <i class="fa-solid fa-icons"></i>
+                </div>
+                <h2 class="services-title">How I can help?</h2>
+            </div>
+            <div class="services-list">
+                <div class="services-item">
+                    <h3 class="services-item-title">Web Deelopment</h3>
+                    <p class="services-item-dec">
+                        Custom websites and front-end experience bult with clean,
+                        organizend, and sclable code.
+                    </p>
+                </div>
+                <div class="services-item">
+                    <h3 class="services-item-title">Responsive Interdaces</h3>
+                    <p class="services-item-dec">
+                        Thoughtfully designed layout that adapt beautifully across
+                        phones, tablets, and desktops.
+                    </p>
+                </div>
+                <div class="services-item">
+                    <h3 class="services-item-title">Interactive Experiences</h3>
+                    <p class="services-item-dec">
+                        Mico-interaction, UI behaviors, and smooth details that make
+                        digital product memonable
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact-section" id="contect">
+        <div class="container">
+            <div class="contact-card-box">
+                <div class="content-grid">
+                    <div class="content-info">
+                        <h2 class="content-title">Let's Talk</h2>
+                        <p class="content-decs">
+                            Have a project in mind, an opportunity, or just want to say hi?
+                            Send me a message and let's creat somthing thoughtful together
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="">
+                                    <span class="detail-label">Email</span>
+                                    <a href="veasnamongkol735@gmail.com"
+                                        class="detail-value"
+                                        >veasnamongkol735@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Phnom Penh</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-detail-icon">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                </div>
+                                <div class="contact-item">
+                                    <span class="detail-label">Availablitly</span>
+                                    <span class="detail-value">Available for freelance & full-time work</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- form -->
+                    <div class="contact-form-wrap">
+                        <from id="porfoliocontactForm" class="contact-form">
+                            <div class="form-group">
+                                <label class="contactName">Your Name</label>
+                                <input type="text" id="contactName" class="form-control" placeholder="Mongkol" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="contactName">Your Email</label>
+                                <input type="email" id="contactEmail" class="form-control"
+                                    placeholder="veasnamongkol735@gmail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="contactName">Subject</label>
+                                <input type="text" id="contactSubject" class="form-control"
+                                    placeholder="Project inquery" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="contactName">Message</label>
+                                <textarea class="form-control" id="contactMessage" rows="4"
+                                    placeholder="Tell me about your project...">
+                                </textarea>
+                            </div>
+                            <button type="submit" class="btn-form-submit">Send Message</button>
+                            <p class="form-status succes">Thank you! Your message has been received</p>
+                        </from>
+                    </div>
+                </div>
+            </div>
+         </div>
+    </section>
+    <!-- JS -->
+     <script src="main.js"></script>
+     
+</body>
+
+</html>
